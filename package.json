@@ -1,0 +1,1 @@
+{"description":"Portfolio lab: signed webhook fan-out with idempotency, exponential backoff + jitter, circuit breaker, dead-letter queue and replay. Node built-ins only.","engines":{"node":">=18"},"name":"webhook-relay-retry-engine","private":true,"scripts":{"smoke":"node scripts/smoke.js","start":"node src/server.js","test":"node test/run-tests.js"},"version":"1.0.0"}
